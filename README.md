@@ -23,7 +23,7 @@ This program shows you IMSI numbers, country, brand and operator of cellphones a
 
 ## Install
 
-You can install IMSI-Catcher easily using popular Python package managers such as `pipx` or `uv`. We strongly recommend using `uv` as it provides a combination of excellent speed and safety for your installations.
+You can install IMSI-Catcher easily using popular Python package managers such as `pipx` or `uv`. We strongly recommend using `uv` as it provides a combination of excellent speed and safety for your installations. See how to install `uv` [here](https://docs.astral.sh/uv/getting-started/installation/) and `pipx` [here](https://pipx.pypa.io/stable/how-to/install-pipx.html).
 
 ```sh
 uv tool install git+https://github.com/Oros42/IMSI-catcher.git
@@ -108,6 +108,27 @@ Now, change the frequency until it display, in terminal, something like that :
 15 06 21 00 01 f0 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b
 25 06 21 00 05 f4 f8 68 03 26 23 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b 2b
 49 06 1b 95 cc 02 f8 02 01 9c c8 03 1e 57 a5 01 79 00 00 1c 13 2b 2b
+```
+
+### Usage (by cloning the repo)
+
+If you've cloned the repo, you can run the project directly by running any of these:
+
+```bash
+uv run src/imsi_catcher/simple_IMSI_catcher.py
+```
+
+or with the system Python:
+
+```bash
+sudo python src/imsi_catcher/simple_IMSI_catcher.py
+```
+
+or make the script executable and run it directly:
+
+```bash
+chmod +x src/imsi_catcher/simple_IMSI_catcher.py
+./src/imsi_catcher/simple_IMSI_catcher.py
 ```
 
 ### Wireshark
